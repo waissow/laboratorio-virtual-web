@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laboratório Virtual — pH e misturas</title>
+<meta name="description" content="Simulador de pH no navegador: misture ácido, base e água e veja o pH, a cor do indicador e a conta aberta.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="bancada">
+  <header>
+    <h1>Laboratório Virtual</h1>
+    <p class="sub">Mistura ácido, base e água no béquer e vê o pH mudar.
+    É o modelo de sala de aula — ácido e base <strong>fortes</strong>, conta aberta, sem mágica.</p>
+  </header>
+
+  <section class="palco">
+    <div class="bequer" aria-hidden="true">
+      <div class="liquido" id="liquido"></div>
+      <div class="marcas"><span>300</span><span>200</span><span>100</span></div>
+    </div>
+    <div class="leitura">
+      <div class="ph-numero" id="phNumero">7,0</div>
+      <div class="ph-rotulo" id="phRotulo">neutro</div>
+      <div class="escala" id="escala" role="img" aria-label="Escala de pH de 0 a 14"></div>
+      <p class="conta" id="conta"></p>
+    </div>
+  </section>
+
+  <section class="controles">
+    <div class="cartao acido">
+      <h2>Ácido forte <span>HCl</span></h2>
+      <label>Volume <output id="volAcidoOut">50 mL</output>
+        <input type="range" id="volAcido" min="0" max="200" value="50" step="5">
+      </label>
+      <label>Concentração <output id="concAcidoOut">0,10 mol/L</output>
+        <input type="range" id="concAcido" min="1" max="100" value="10" step="1">
+      </label>
+    </div>
+
+    <div class="cartao base">
+      <h2>Base forte <span>NaOH</span></h2>
+      <label>Volume <output id="volBaseOut">0 mL</output>
+        <input type="range" id="volBase" min="0" max="200" value="0" step="5">
+      </label>
+      <label>Concentração <output id="concBaseOut">0,10 mol/L</output>
+        <input type="range" id="concBase" min="1" max="100" value="10" step="1">
+      </label>
+    </div>
+
+    <div class="cartao agua">
+      <h2>Água <span>diluição</span></h2>
+      <label>Volume <output id="volAguaOut">50 mL</output>
+        <input type="range" id="volAgua" min="0" max="200" value="50" step="5">
+      </label>
+      <div class="atalhos">
+        <button type="button" data-cenario="neutro">Só água</button>
+        <button type="button" data-cenario="vinagre">Tipo vinagre*</button>
+        <button type="button" data-cenario="neutralizar">Neutralizar</button>
+        <button type="button" data-cenario="sabao">Tipo sabão*</button>
+      </div>
+      <p class="nota">*aproximação pelo pH — vinagre e sabão de verdade são
+      ácido/base fracos, aqui entra o modelo forte.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Feito por <a href="https://github.com/waissow">Walysson Lima</a> ·
+    Engenharia de IA &amp; Química · Fortaleza/CE</p>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
