@@ -1,6 +1,9 @@
+![Laboratório Virtual — pH e misturas no navegador](imagens/banner-laboratorio-virtual-web.png)
+
+*Identidade Web Wild — lava + roxo, Montserrat Thin nos títulos.*
+
 # Laboratório Virtual — pH e misturas
 
-![Laboratório Virtual — pH e misturas no navegador](imagens/banner-laboratorio-virtual-web.png)
 
 Um béquer no navegador: você mistura ácido, base e água com os controles e vê o pH mudar na hora — número, cor do indicador e a conta aberta embaixo. Fiz porque pH é daqueles assuntos que só entra na cabeça mexendo: diluir, neutralizar, passar do ponto e ver o número pular.
 
@@ -44,4 +47,4 @@ MIT — pode usar, estudar e adaptar. Se for da química também, me conta o que
 
 ---
 
-[Walysson Lima](https://github.com/waissow) · Fortaleza/CE e Caxias/MA · Engenharia de IA & Química
+[Walysson Lima](https://github.com/waissow) · Caxias/MA · Engenharia de IA & Química
