@@ -1,6 +1,6 @@
 ![Laboratório Virtual — pH e misturas no navegador](imagens/banner-laboratorio-virtual-web.png)
 
-*Identidade Web Wild — lava + roxo, Montserrat Thin nos títulos.*
+*Identidade Web Wild — preto e branco, Geist nos títulos.*
 
 # Laboratório Virtual — pH e misturas
 
